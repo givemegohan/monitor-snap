@@ -1,0 +1,19 @@
+[package]
+name = "monitor-snap"
+version = "0.1.0"
+edition = "2021"
+authors = ["givemegohan"]
+license = "MIT"
+description = "Monitor-focused screenshot tool for Windows"
+repository = "https://github.com/givemegohan/monitor-snap"
+keywords = ["screenshot", "monitor", "windows", "hotkey"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+image = "0.25"
+chrono = "0.4"
+
+[build-dependencies]
+embed-resource = "3.0"
+

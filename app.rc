@@ -1,0 +1,7 @@
+// Resource script file
+// Embeds the manifest file into the executable
+
+#define RT_MANIFEST 24
+#define APP_MANIFEST 1
+
+APP_MANIFEST RT_MANIFEST "app.manifest"
